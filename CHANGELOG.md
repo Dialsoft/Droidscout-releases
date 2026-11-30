@@ -1,5 +1,9 @@
 # DroidScout changelog
 
+## 1.0.1 - November 30, 2026
+- Fixed: the processor could show an internal ID (for example "221f") instead of its name on some phones, including US Galaxy S26 models. DroidScout now checks every place Android keeps the chip's model code, and the Processor page lists them all under "Chip ID codes".
+- New: automatic updates. DroidScout checks GitHub every 6 hours, even while it's closed (Settings > Check for updates every). After this update, new versions install by themselves on Android 12 and newer - in the background, or as you leave DroidScout if it's open (Settings > Install updates automatically).
+
 ## 1.0.0 - November 30, 2026
 First release.
 - Summary with a problem strip (red / yellow, tap for the page that explains it) and a card with a picture for every part of the phone.
