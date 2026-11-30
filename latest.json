@@ -1,9 +1,9 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "released": "2026-11-30",
   "apk": "https://github.com/Dialsoft/droidscout-releases/raw/main/DroidScout.apk",
-  "sha256": "bcd8cd7bf8f9197c427ec6e95ecf89cf3357788f6505f654c0c47d905a152e45",
-  "size": 765257,
+  "sha256": "3213122eb07427c33c944d3e6c3de03fb07b6127785324123b9bee62f870f2ab",
+  "size": 766033,
   "min_android": "8.0",
-  "notes": "Fixes the processor showing an internal ID (like \"221f\") instead of its name on some phones, including US Galaxy S26 models. Adds automatic updates: DroidScout checks every 6 hours, even while closed, and after this update installs new versions by itself on Android 12 and newer."
+  "notes": "Fixes a false \"chip is hot\" alarm (105 \u00b0C / 221 \u00b0F) on some Snapdragon phones, including US Galaxy S26 models: sensors that aren't temperatures are now skipped, and impossible readings never raise an alarm."
 }
