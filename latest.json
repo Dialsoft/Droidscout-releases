@@ -1,0 +1,9 @@
+{
+  "version": "1.0.0",
+  "released": "2026-11-30",
+  "apk": "https://github.com/Dialsoft/droidscout-releases/raw/main/DroidScout.apk",
+  "sha256": "19038746cec3949473c3f4d0ba74545377f519f93a47f407b3046d3dc9a904fe",
+  "size": 759765,
+  "min_android": "8.0",
+  "notes": "First release: Summary with problems at the top, live core meter, processor, memory, storage, battery health, thermal, display, graphics, cameras, sensors, network, security and apps pages, speed tests, shareable report, and self-updating."
+}
